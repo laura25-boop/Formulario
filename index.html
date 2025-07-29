@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Formulario Avansado</title>
+      <link rel="stylesheet" href="styles.css" />
+       <h1>Formulario Sena V1 </h1>
+       <h2>Gracias por dejar sus datos</h2>
+  </head>
+  <body>
+    <div class="container">
+     
+
+        <!--Nombre con validacion en tiempo real-->
+        <div class="form-group">
+          <label for="nombres">Name</label>
+          <input
+            type="text"
+            id="nombres"
+            name="nombres"
+            required
+            autofocus
+            placeholder="Please enter your name"
+            pattern="[A-zA-ZÀ-ÿÑñ\s]{3,40}"
+          />
+          <div class="mensaje-error" id="errorNombre"></div>
+          <div class="mensaje-exito" id="exitoNombre"></div>
+        </div>
+
+       
+        <!--Email con validacion en tiempo real-->
+        <div class="form-group">
+          <label for="correo">Email</label>
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            required
+            placeholder="Please enter your email" 
+            pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>
+         <div class="mensaje-error" id="errorCorreo"></div>
+        <div class="mensaje-exito" id="exitoCorreo"></div>
+        </div>
+
+         <!--Age con validacion en tiempo real-->
+        <div class="form-group">
+          <label for="Edad">Age</label>
+          <input
+            type="edad"
+            id="edad"
+            name="edad"
+            required
+            placeholder="Please enter your age" 
+            />
+         <div class="mensaje-error" id="errorEdad"></div>
+        <div class="mensaje-exito" id="exitoEdad"></div>
+        </div>
+
+        <!--Select option-->
+        <div class="contenedor"> 
+            <label for="pais">Country</label>
+            <select name="Select one option" id="Select">
+         <option value="" disabled selected>Select one option</option>
+            <option value="Colombia">Colombia</option>
+            <option value="Mexico">Mexico</option>
+            <option value="Aregentia">Argentina</option>
+        </div>
+      </select>
+      <br>
+      <br>
+      <form>
+    <p>Do you plan to buy a new car in the next 5 years?</p>
+    <label><input type="radio" name="car-plan" value="yes"> Yes</label>
+    <label><input type="radio" name="car-plan" value="no"> No</label>
+    <label><input type="radio" name="car-plan" value="maybe"> Maybe</label>
+      </form>
+        
+    <p>what is your favorite car brand?</p>
+    <div class="contenedor">
+            <select name="Select one option" id="Select">
+         <option value="" disabled selected>Select one option</option>
+            <option value="Colombia">Kia</option>
+            <option value="Mexico">Hyundai</option>
+            <option value="Aregentia">Toyota</option>
+        </div>
+      </select>
+
+     <form>
+    <p>What type of means of transportation do you own?</p>
+    <label><input type="checkbox" name="car-plan" value="Car"> Car</label>
+    <label><input type="checkbox" name="car-plan" value="Boat"> Boat</label>
+    <label><input type="checkbox" name="car-plan" value="Bicycle"> Bicycle</label>
+    <label><input type="checkbox" name="car-plan" value="Motorcycle"> Motorcycle</label>
+    <label><input type="checkbox" name="car-plan" value="Plane"> Plane</label>
+    <label><input type="checkbox" name="car-plan" value="Bike"> Bike</label>
+      </form>
+    
+    <p>Any comments suggestions?</p>
+      <!--Comentario con contador-->
+      <div class="form-group">
+          <textarea
+            id="comentarios"
+            name="comentarios"
+            rows="4"
+            maxlength="500"
+            placeholder="Please enter your comments"></textarea>
+          <div class="contador-caracteres">
+          </div>
+        </div>
+
+      <button
+        type="submit"
+        id="submitBtn"
+        class="btn btn-primary"
+        disabled>
+        Sudmit 
+      </button>
+    </form>
+
+    <!-- Resumen de datos -->
+    <div id="resumenDatos" class="resumen-datos">
+      <h3>Resumen de datos enviados:</h3>
+      <div id="contenidoResumen"></div>
+      <button type="button" onclick="reiniciarFormulario()" class="btn btn-primary" style="margin-top: 15px;">
+        Nuevo Formulario
+      </button>
+    </div>
+
+  </div><!--container -->
