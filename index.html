@@ -11,7 +11,7 @@
   <body>
     <div class="container">
      
-
+ <form id="FormulaeioAvanzado"></form>
         <!--Nombre con validacion en tiempo real-->
         <div class="form-group">
           <label for="nombres">Name</label>
@@ -112,19 +112,17 @@
       <button
         type="submit"
         id="submitBtn"
-        class="btn btn-primary"
-        disabled>
+        class="btn btn-primary">
         Sudmit 
       </button>
     </form>
 
-    <!-- Resumen de datos -->
-    <div id="resumenDatos" class="resumen-datos">
-      <h3>Resumen de datos enviados:</h3>
-      <div id="contenidoResumen"></div>
-      <button type="button" onclick="reiniciarFormulario()" class="btn btn-primary" style="margin-top: 15px;">
-        Nuevo Formulario
-      </button>
-    </div>
+</body>
 
-  </div><!--container -->
+<script type="module" src="main.js"></script>
+<script>
+  emailjs.init('Gw-00_Rf3bazcCljJ')
+</script>
+<script src="https://cdn.jsdeliver.net/npm/@emailjs/browser@4/dist/email.main.js"></script>
+
+</html>
